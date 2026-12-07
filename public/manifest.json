@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "BetterPomo",
+  "short_name": "BetterPomo",
+  "version": "1.0.0",
+  "description": "Project-tagged Pomodoro focus timer with fast Day, Week, and Month analytics histograms.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "BetterPomo — Project Pomodoro Timer",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_page": "dashboard.html"
+}
