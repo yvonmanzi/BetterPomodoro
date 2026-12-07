@@ -66,9 +66,9 @@ export const PROJECT_COLORS = [
 ] as const;
 
 export const DEFAULT_SETTINGS: TimerSettings = {
-  focusMinutes: 25,
-  shortBreakMinutes: 5,
-  longBreakMinutes: 15,
+  focusMinutes: 60,
+  shortBreakMinutes: 10,
+  longBreakMinutes: 30,
   longBreakInterval: 4,
 };
 
